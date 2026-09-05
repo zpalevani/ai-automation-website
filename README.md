@@ -2,6 +2,8 @@
 
 A polished one-page website for Arete Systems, positioning the business around operational excellence, practical AI adoption, workflow automation, and team enablement.
 
+**Live site:** https://zpalevani.github.io/ai-automation-website/
+
 ## Tech Stack
 
 - Next.js
