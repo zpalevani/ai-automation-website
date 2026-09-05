@@ -5,8 +5,8 @@ const isGitHubPages = process.env.GITHUB_PAGES === "true";
 const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
-  basePath: isGitHubPages ? "/automation_with_zara" : undefined,
-  assetPrefix: isGitHubPages ? "/automation_with_zara/" : undefined,
+  basePath: isGitHubPages ? "/ai-automation-website" : undefined,
+  assetPrefix: isGitHubPages ? "/ai-automation-website/" : undefined,
   images: {
     unoptimized: true,
   },
