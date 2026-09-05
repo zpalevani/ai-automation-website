@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BigQuery Release Notes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+  </head>
+  <body>
+    <main class="shell">
+      <section class="masthead" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">BigQuery feed</p>
+          <h1 id="page-title">Release notes social post generator</h1>
+          <p class="lede">Turn the latest BigQuery updates into concise social posts.</p>
+        </div>
+        <div class="actions">
+          <button id="refresh-button" type="button">Refresh</button>
+          <button id="export-button" type="button">CSV</button>
+          <label class="theme-toggle">
+            <input id="theme-toggle" type="checkbox">
+            <span>Dark</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="status-row" aria-live="polite">
+        <p id="status">Loading release notes...</p>
+        <a href="{{ feed_url }}" target="_blank" rel="noreferrer">Feed source</a>
+      </section>
+
+      <section class="workspace">
+        <aside class="composer" aria-labelledby="composer-title">
+          <h2 id="composer-title">Draft post</h2>
+          <textarea id="post-text" rows="9" spellcheck="true"></textarea>
+          <div class="composer-actions">
+            <button id="copy-post-button" type="button">Copy</button>
+            <a id="tweet-link" class="button-link" target="_blank" rel="noreferrer">Post</a>
+          </div>
+        </aside>
+
+        <section class="release-list" id="release-list" aria-label="Release notes"></section>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+  </body>
+</html>
