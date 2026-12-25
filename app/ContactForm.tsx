@@ -135,7 +135,16 @@ export default function ContactForm() {
       </label>
       {status === "error" ? (
         <p role="alert" className="rounded-2xl bg-red-50 p-4 text-sm font-semibold text-red-700">
-          The form could not be sent. Please email zpalevani@gmail.com directly.
+          The form could not be sent. Please{" "}
+          <a
+            href="https://www.linkedin.com/in/zara-palevani/"
+            target="_blank"
+            rel="noreferrer"
+            className="underline"
+          >
+            message me on LinkedIn
+          </a>{" "}
+          instead.
         </p>
       ) : null}
       <button
